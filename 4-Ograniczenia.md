@@ -1,0 +1,1 @@
+Istnieje ograniczona możliwość zmiany silników zarządzania bazami danych, pomimo wykorzystania frameworka Django ze względu na silne uzależnienie od `GeoDjango` i wykorzystywanie obiektów typu `Spatial`.
