@@ -1,0 +1,60 @@
+ - Zarządzanie użytkownikami
+   - Obsługiwanie użytkownika
+     - Uwierzytelnianie (logowanie)
+     - Zmiana hasła użytkownika
+     - Przypomnienie hasła użytkownika
+     - Weryfikacja adresu e-mail
+     - Rejestracja użytkownika
+     - Edycja profilu użytkownika
+     - Wyświetlanie listy użytkowników
+     - Wyświetlanie profilu użytkownika
+     - Szczegółowa kontrola uprawnień
+     - Zarządzanie uprawnieniami użytkownika
+   - Obsługiwanie adresów użytkownika
+     - Wyświetlanie adresów zalogowanego użytkownika
+     - Wyświetlanie adresów danego użytkownika
+     - Aktualizacja nieużywanego adresu użytkownika
+     - Usuwanie nieużywanego adresu użytkownika
+ - Zarządzanie wycieczkami
+   - Obsługa krajów wycieczek
+     - Dodawanie kraju
+     - Usuwanie kraju
+     - Aktualizacja kraju
+   - Obsługa lokalizacji wycieczek
+     - Dodawanie lokalizacji wycieczek
+     - Usuwanie lokalizacji wycieczek
+     - Aktualizacja lokalizacji wycieczek
+     - Prezentacja lokalizacji w formie mapy
+   - Obsługa wycieczek
+     - Wyświetlenie listy wycieczek
+     - Wyświetlenie szczególowego opisu wycieczki
+     - Prezentacja wycieczek w formie mapy
+     - Wyszukiwanie wycieczek na podstawie lokalizacji
+     - Wyszukiwanie wycieczek na podstawie lokalizacji i kraju
+     - Dodawanie wycieczki
+     - Usuwanie wycieczki
+     - Aktualizacja wycieczki
+   - Obsługa fotografii wycieczki
+     - Dodawanie zdjęcia wycieczki
+     - Usuwanie zdjęcia wycieczki
+     - Zastąpienie zdjęcia wycieczki
+     - Wyświetlenie galerii fotografii wycieczki
+
+ - Zarządzanie zamówieniami
+    - Obsługa zamówień
+      - Wyświetlenie listy zamówień użytkownika
+      - Wyszukiwanie zamówień
+      - Wyświetlenie danych zamówienia
+      - Rejestracja zamówienia użytkownika
+      - Aktualizacja zamówienia
+      - Usuwanie zamówienia
+  - Obsługa ewidencji gości
+     - Rejestracja gości
+     - Usuwanie gości dla nieopłaconego zamówienia
+     - Aktualizacja danych gościa dla nieopłaconego zamówienia
+   - Obsługa płatności
+     - Wyświetlenie stanu płatności zamówienia
+     - Zarejestrowanie płatności przez uprawnionego 
+     - Cofanie rejestracji płatności
+     - Aktualizacja formy płatności
+     - Zarządzanie formami płatności.
