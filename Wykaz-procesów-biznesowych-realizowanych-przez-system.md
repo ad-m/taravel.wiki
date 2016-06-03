@@ -58,3 +58,6 @@
      - Cofanie rejestracji płatności
      - Aktualizacja formy płatności
      - Zarządzanie formami płatności.
+
+W przygotowaniu niniejszego wykazu i specyfikacji procesów biznesowych zgodnie z udzielonymi wskazówkami odwołano się do prezentacji audytu wybranych obszarów zarządzania systemami i zasobami IT w zakresie ePUAP, realizowanych w ramach projektu Budowa elektronicznej Platformy Usług Administracji Publicznej - ePUAP2  przygotowany na podstawie umowy nr 1/DKSiW/2015 zawartej pomiędzy Ministrem Cyfryzacji, a Centralnym Ośrodkiem Informatyki dnia 04.12.2015 r. 
+Treść prezentacji jest dostępna na stronie Ministerstwa Cyfryzacji: https://mc.gov.pl/aktualnosci/sztab-kryzysowy-pracuje-nad-naprawa-epuap
